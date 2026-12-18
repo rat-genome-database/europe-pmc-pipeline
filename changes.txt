@@ -1,3 +1,6 @@
+Dec 18, 2026
+  scripts synced with PROD: added createAndSend.sh and sendFiles.sh; files are sent only from REED, ftp credentials kept out of git; updated dependencies
+
 Oct 20, 2026
   migrated to postgres; updated dependencies
 
